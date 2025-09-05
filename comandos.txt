@@ -1,0 +1,2 @@
+Ver los commits realizados:
+	git log --graph --all --decorate
